@@ -141,7 +141,27 @@ function officeCards() {
 		</div>` ).join( '' ) + '</div>';
 }
 
+/**
+ * Placeholder shown where the old WordPress upload forms were, until a
+ * HIPAA-compliant form service is chosen. Never replace this with a form that
+ * emails or stores patient files without a BAA in place.
+ */
+function formPending( kind ) {
+	const phones = site.phoneOrder.map( loc ).map( ( l ) =>
+		`<li><strong>${ esc( l.name ) }:</strong> <a href="${ tel( l.phone ) }">${ esc( l.phone ) }</a></li>` ).join( '' );
+	const text = kind === 'employment'
+		? 'Our online inquiry form is being updated. In the meantime, please call either office and ask about private practice opportunities.'
+		: 'Online form submission is being moved to a new secure service. Until it’s ready, please call either office and our staff will tell you how to send your completed form.';
+	return `<div class="form-pending" role="note">
+		<h3 class="h5">Online submission coming soon</h3>
+		<p>${ text }</p>
+		<ul class="list-unstyled mb-0">${ phones }</ul>
+	</div>`;
+}
+
 const shortcodes = {
+	'form-pending-patient': () => formPending( 'patient' ),
+	'form-pending-employment': () => formPending( 'employment' ),
 	locations: locationsBand,
 	offices: officeCards,
 	phones: () => phonesBlock(),

@@ -286,6 +286,96 @@ body.admin-bar .site-header { top: var(--wp-admin--admin-bar--height, 32px); }
 	.office-card { flex-direction: column; }
 }
 
+/* ---------- Content components ---------- */
+
+.entry-content h3 { color: var(--uscs-green); font-size: 125%; }
+
+.entry-content a[href$=".pdf"]::after {
+	content: 'PDF';
+	display: inline-block;
+	margin-left: .4rem;
+	padding: 0 .35rem;
+	font-size: .7rem;
+	font-weight: 700;
+	line-height: 1.5;
+	vertical-align: middle;
+	color: #fff;
+	background: var(--uscs-red);
+	border-radius: .25rem;
+}
+
+/* Three-step instructions */
+.steps {
+	list-style: none;
+	counter-reset: step;
+	display: grid;
+	gap: 1rem;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	padding: 0;
+	margin: 2rem 0;
+}
+
+.steps li {
+	counter-increment: step;
+	position: relative;
+	padding: 3.75rem 1.25rem 1.25rem;
+	text-align: center;
+	background: #f5faf6;
+	border-radius: .75rem;
+	border-top: 4px solid var(--uscs-green);
+	transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.steps li:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 60, 25, .12); }
+
+.steps li::before {
+	content: counter(step);
+	position: absolute;
+	top: 1rem;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 2.25rem;
+	height: 2.25rem;
+	border-radius: 50%;
+	display: grid;
+	place-items: center;
+	font-weight: 700;
+	color: #fff;
+	background: var(--uscs-green);
+}
+
+/* Providers */
+.provider-list {
+	display: grid;
+	gap: 1.25rem;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 460px), 1fr));
+	margin-top: 2rem;
+}
+
+.provider-card {
+	padding: 1.5rem;
+	border-radius: .75rem;
+	background: #fff;
+	border: 1px solid #e3eee6;
+	border-top: 4px solid var(--uscs-green);
+	box-shadow: 0 2px 8px rgba(0, 0, 0, .04);
+}
+
+.provider-card p { margin-bottom: .6rem; }
+.provider-name { color: var(--uscs-green); font-size: 1.2rem; font-weight: 700; padding-bottom: .25rem; margin-bottom: .25rem; }
+.provider-summary { color: var(--uscs-blue); font-weight: 700; }
+.provider-card strong { font-size: .8rem; letter-spacing: .05em; color: #555; }
+
+/* Placeholder where upload forms will go */
+.form-pending {
+	padding: 1.5rem;
+	border-radius: .75rem;
+	background: var(--uscs-cream);
+	border-left: 6px solid var(--uscs-blue);
+}
+
+.form-pending h3 { color: var(--uscs-green-dark); }
+
 /* ---------- Footer ---------- */
 
 .site-footer { color: #fff; }
