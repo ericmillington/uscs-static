@@ -6,13 +6,12 @@
   "customDomain": "",
   "description": "Union Counseling (USCS Behavioral Health) provides a full spectrum of mental health services for children, adolescents, adults and families in Malta and Niskayuna, New York.",
   "themeColor": "#189146",
-
   "locations": [
     {
       "id": "niskayuna",
       "name": "Niskayuna",
       "street": "2310 Nott Street East",
-      "suite": "",
+      "suite": "Suite 3",
       "city": "Niskayuna",
       "state": "NY",
       "zip": "12309",
@@ -35,33 +34,90 @@
       "mapImage": "/assets/img/map-malta.png"
     }
   ],
-
-  "phoneOrder": ["malta", "niskayuna"],
-
-  "nav": [
-    { "label": "USCS Home", "url": "/" },
-    { "label": "About USCS", "children": [
-      { "label": "Full Spectrum Behavioral Health Services", "url": "/about-union-counseling/" },
-      { "label": "Why choose USCS?", "url": "/why-choose-uscs/" },
-      { "label": "Meet Our Providers", "url": "/meet-our-providers/" },
-      { "label": "Payments and Insurance", "url": "/payments-and-insurance/" },
-      { "label": "Opportunities for Private Practice", "url": "/employment/" }
-    ]},
-    { "label": "Forms Library", "children": [
-      { "label": "Patient Financial and Clinical Forms", "url": "/forms-library/" },
-      { "label": "Printable Forms", "url": "/printable-forms/" }
-    ]},
-    { "label": "Contact Us", "url": "/contact-us/" }
+  "phoneOrder": [
+    "malta",
+    "niskayuna"
   ],
-
+  "nav": [
+    {
+      "label": "USCS Home",
+      "url": "/"
+    },
+    {
+      "label": "About USCS",
+      "children": [
+        {
+          "label": "Full Spectrum Behavioral Health Services",
+          "url": "/about-union-counseling/"
+        },
+        {
+          "label": "Why choose USCS?",
+          "url": "/why-choose-uscs/"
+        },
+        {
+          "label": "Meet Our Providers",
+          "url": "/meet-our-providers/"
+        },
+        {
+          "label": "Payments and Insurance",
+          "url": "/payments-and-insurance/"
+        },
+        {
+          "label": "Opportunities for Private Practice",
+          "url": "/employment/"
+        }
+      ]
+    },
+    {
+      "label": "Forms Library",
+      "children": [
+        {
+          "label": "Patient Financial and Clinical Forms",
+          "url": "/forms-library/"
+        },
+        {
+          "label": "Printable Forms",
+          "url": "/printable-forms/"
+        }
+      ]
+    },
+    {
+      "label": "Contact Us",
+      "url": "/contact-us/"
+    }
+  ],
   "quickLinks": [
-    { "label": "Home", "url": "/" },
-    { "label": "Our Services", "url": "/about-union-counseling/" },
-    { "label": "Why Choose USCS?", "url": "/why-choose-uscs/" },
-    { "label": "Meet Our Providers", "url": "/meet-our-providers/" },
-    { "label": "Payments & Insurance", "url": "/payments-and-insurance/" },
-    { "label": "Forms Library", "url": "/forms-library/" },
-    { "label": "Careers", "url": "/employment/" },
-    { "label": "Contact Us", "url": "/contact-us/" }
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Our Services",
+      "url": "/about-union-counseling/"
+    },
+    {
+      "label": "Why Choose USCS?",
+      "url": "/why-choose-uscs/"
+    },
+    {
+      "label": "Meet Our Providers",
+      "url": "/meet-our-providers/"
+    },
+    {
+      "label": "Payments & Insurance",
+      "url": "/payments-and-insurance/"
+    },
+    {
+      "label": "Forms Library",
+      "url": "/forms-library/"
+    },
+    {
+      "label": "Careers",
+      "url": "/employment/"
+    },
+    {
+      "label": "Contact Us",
+      "url": "/contact-us/"
+    }
   ]
 }

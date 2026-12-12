@@ -168,6 +168,19 @@ const shortcodes = {
 	cta: () => ctaButtons(),
 };
 
+/** Add "PDF, 420 KB" after every link to a file in /assets/files. */
+function annotateFiles( html ) {
+	return html.replace( /(<a\b[^>]*href="\/assets\/files\/([^"]+\.pdf)"[^>]*>)([\s\S]*?)<\/a>/g, ( all, open, file, text ) => {
+		const full = path.join( SRC, 'assets', 'files', file );
+		if ( ! fs.existsSync( full ) ) {
+			throw new Error( `Linked file missing: /assets/files/${ file }` );
+		}
+		const kb = fs.statSync( full ).size / 1024;
+		const size = kb >= 1024 ? `${ ( kb / 1024 ).toFixed( 1 ) } MB` : `${ Math.round( kb ) } KB`;
+		return `${ open }${ text }</a> <span class="file-meta">PDF, ${ size }</span>`;
+	} );
+}
+
 function applyShortcodes( body ) {
 	return body.replace( /(?:<p>\s*)?\[\[([a-z-]+)\]\](?:\s*<\/p>)?/g, ( all, name ) => {
 		if ( ! shortcodes[ name ] ) {
@@ -315,7 +328,7 @@ function pageMain( meta, body ) {
 		${ brandBar() }
 		<article class="content page-body">
 			<h1 class="entry-title reveal">${ esc( meta.title ) }</h1>
-			<div class="entry-content">${ applyShortcodes( body ) }</div>
+			<div class="entry-content">${ annotateFiles( applyShortcodes( body ) ) }</div>
 		</article>
 	</div>
 </main>`;
