@@ -1,0 +1,10 @@
+{
+  "name": "uscs-static",
+  "private": true,
+  "description": "USCS Behavioral Health / Union Counseling website (static).",
+  "scripts": {
+    "build": "node build.js",
+    "preview": "node build.js && npx serve dist"
+  },
+  "engines": { "node": ">=18" }
+}

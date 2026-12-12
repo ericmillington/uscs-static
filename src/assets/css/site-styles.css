@@ -1,0 +1,191 @@
+@charset "UTF-8";
+/*
+ * USCS site styles: the original look, de-duplicated.
+ * The old file declared most rules twice and had a few invalid properties;
+ * the values below are the ones that were actually winning in the browser.
+ * New header/footer/motion styles live in enhancements.css.
+ */
+
+:root {
+	--uscs-green: #189146;
+	--uscs-green-nav: #008000;
+	--uscs-green-menu: #009c48;
+	--uscs-green-dark: #00622d;
+	--uscs-green-deep: #00401e;
+	--uscs-green-soft: #91ce96;
+	--uscs-blue: #265aff;
+	--uscs-cream: #f3e9ce;
+	--uscs-red: #cb2f40;
+	--uscs-red-dark: #b82939;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+	font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+}
+
+/* Headings */
+
+h1 {
+	font-size: 150%;
+	font-weight: 700;
+	color: var(--uscs-green);
+	padding-bottom: 30px;
+}
+
+h2 {
+	font-size: 125%;
+	padding-bottom: 10px;
+}
+
+h4 {
+	font-size: 115%;
+	padding-bottom: 5px;
+	color: var(--uscs-blue);
+}
+
+/* Utilities */
+
+.center-for-phone { text-align: center; }
+@media (min-width: 768px) {
+	.center-for-phone { text-align: left; }
+}
+
+.top-padding-photo { padding-top: 0; }
+.header-spacing { padding-top: 4%; padding-bottom: 4%; }
+.widthchange { max-width: 70%; }
+.larger-text { font-size: 120%; }
+.button-padding { padding-top: 30px; }
+.small-marker { max-height: 20px; }
+.red { color: red; }
+.blue-button { color: blue; }
+.fab-bars { color: #fff; }
+
+/* Homepage */
+
+.homepage-copy {
+	font-size: 120%;
+	padding-top: 70px;
+}
+
+.home-highlight {
+	color: var(--uscs-blue);
+	font-weight: 700;
+}
+
+.puzzle-guy {
+	width: 75%;
+	max-width: 450px;
+}
+
+/* Locations band */
+
+.locations {
+	background-color: var(--uscs-green);
+	color: #fff;
+	border-top: 12px solid var(--uscs-blue);
+}
+
+.name-highlight {
+	font-weight: 700;
+	font-size: 120%;
+	color: var(--uscs-cream);
+}
+
+.map-link:hover { opacity: .75; }
+
+.locations-link { color: #fff; }
+.locations-link:hover { color: var(--uscs-green-deep); }
+
+.locations-interior { text-align: right; }
+
+/* Navigation */
+
+a.nav-link {
+	color: var(--uscs-cream);
+	font-size: 110%;
+}
+
+.dropdown-item {
+	color: #fff;
+	background-color: var(--uscs-green-dark);
+}
+
+.depth_0 { background-color: var(--uscs-green-dark); }
+
+.offcanvas,
+.offcanvas-sm,
+.offcanvas-md,
+.offcanvas-lg,
+.offcanvas-xl,
+.offcanvas-xxl {
+	background-color: var(--uscs-green-dark);
+	color: #fff;
+}
+
+.btn-outline-secondary {
+	--bs-btn-color: #fff;
+	--bs-btn-border-color: #fff;
+	--bs-btn-hover-color: var(--uscs-green);
+	--bs-btn-hover-bg: #fff;
+	--bs-btn-hover-border-color: #fff;
+	--bs-btn-focus-shadow-rgb: 108, 117, 125;
+	--bs-btn-active-color: var(--uscs-green);
+	--bs-btn-active-bg: #6c757d;
+	--bs-btn-active-border-color: #6c757d;
+	--bs-btn-disabled-color: #6c757d;
+	--bs-btn-disabled-bg: transparent;
+	--bs-btn-disabled-border-color: #6c757d;
+}
+
+/* Bars and bands that page content may use */
+
+.green-menu {
+	background-color: var(--uscs-green-menu);
+	border-bottom: 12px solid var(--uscs-green-soft);
+}
+.green-menu a { color: var(--uscs-cream); font-weight: 700; font-size: 110%; }
+.green-menu a:hover { color: #fff; }
+
+.interior-bar { border-top: 12px solid var(--uscs-green-soft); }
+.interior-bar-footer { border-top: 25px solid #e6e6e6; }
+
+.bootscore-footer {
+	background-color: var(--uscs-green-dark);
+	color: #fff;
+}
+.bootscore-footer a { color: var(--uscs-cream); font-weight: 700; font-size: 110%; }
+.bootscore-footer a:hover { color: #fff; text-decoration: underline; }
+
+.bootscore-info { border-bottom: 12px solid var(--uscs-blue); }
+
+/* Legacy big link tiles (kept in case page content uses them) */
+
+.div-link-become-a-patient,
+.div-link-refer-a-patient {
+	width: 100%;
+	height: 100%;
+	cursor: pointer;
+	position: relative;
+	padding-top: 5%;
+	padding-bottom: 5%;
+}
+.div-link-become-a-patient { background-color: var(--uscs-red); margin: 0 auto; }
+.div-link-become-a-patient:hover { background-color: var(--uscs-red-dark); }
+.div-link-become-a-patient a { color: var(--uscs-cream); }
+.div-link-refer-a-patient { background-color: #919191; }
+.div-link-refer-a-patient:hover { background-color: #848484; }
+.div-link-refer-a-patient a { color: #fff; }
+
+.big-link {
+	position: absolute;
+	text-align: center;
+	top: 0;
+	left: 0;
+	z-index: 1;
+}
+
+.red-button { background-color: var(--uscs-red-dark); }

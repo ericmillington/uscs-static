@@ -1,0 +1,4 @@
+/* Roboto, self-hosted (SIL Open Font License, see fonts/OFL.txt). Latin subset. */
+@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 300; font-display: swap; src: url('../fonts/roboto-300.woff') format('woff'); }
+@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/roboto-400.woff') format('woff'); }
+@font-face { font-family: 'Roboto'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/roboto-700.woff') format('woff'); }

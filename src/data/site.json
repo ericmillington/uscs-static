@@ -1,0 +1,67 @@
+{
+  "name": "USCS Behavioral Health",
+  "shortName": "USCS.info",
+  "practice": "Union Counseling",
+  "url": "https://www.uscs.info",
+  "customDomain": "",
+  "description": "Union Counseling (USCS Behavioral Health) provides a full spectrum of mental health services for children, adolescents, adults and families in Malta and Niskayuna, New York.",
+  "themeColor": "#189146",
+
+  "locations": [
+    {
+      "id": "niskayuna",
+      "name": "Niskayuna",
+      "street": "2310 Nott Street East",
+      "suite": "",
+      "city": "Niskayuna",
+      "state": "NY",
+      "zip": "12309",
+      "phone": "(518) 374-6263",
+      "fax": "(518) 374-1778",
+      "mapUrl": "https://maps.app.goo.gl/72ob7VfKzcYkaDYJ8",
+      "mapImage": "/assets/img/map-niskayuna.png"
+    },
+    {
+      "id": "malta",
+      "name": "Malta",
+      "street": "5 Hemphill Place",
+      "suite": "Suite 121",
+      "city": "Malta",
+      "state": "NY",
+      "zip": "12020",
+      "phone": "(518) 289-5072",
+      "fax": "(518) 289-5225",
+      "mapUrl": "https://goo.gl/maps/HT4nnVXzHWZmL3CP8",
+      "mapImage": "/assets/img/map-malta.png"
+    }
+  ],
+
+  "phoneOrder": ["malta", "niskayuna"],
+
+  "nav": [
+    { "label": "USCS Home", "url": "/" },
+    { "label": "About USCS", "children": [
+      { "label": "Full Spectrum Behavioral Health Services", "url": "/about-union-counseling/" },
+      { "label": "Why choose USCS?", "url": "/why-choose-uscs/" },
+      { "label": "Meet Our Providers", "url": "/meet-our-providers/" },
+      { "label": "Payments and Insurance", "url": "/payments-and-insurance/" },
+      { "label": "Opportunities for Private Practice", "url": "/employment/" }
+    ]},
+    { "label": "Forms Library", "children": [
+      { "label": "Patient Financial and Clinical Forms", "url": "/forms-library/" },
+      { "label": "Printable Forms", "url": "/printable-forms/" }
+    ]},
+    { "label": "Contact Us", "url": "/contact-us/" }
+  ],
+
+  "quickLinks": [
+    { "label": "Home", "url": "/" },
+    { "label": "Our Services", "url": "/about-union-counseling/" },
+    { "label": "Why Choose USCS?", "url": "/why-choose-uscs/" },
+    { "label": "Meet Our Providers", "url": "/meet-our-providers/" },
+    { "label": "Payments & Insurance", "url": "/payments-and-insurance/" },
+    { "label": "Forms Library", "url": "/forms-library/" },
+    { "label": "Careers", "url": "/employment/" },
+    { "label": "Contact Us", "url": "/contact-us/" }
+  ]
+}
